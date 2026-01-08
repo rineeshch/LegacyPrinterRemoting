@@ -1,0 +1,6 @@
+C:\Users\rineesh.ch\source\repos\LegacyPrinterRemoting\SharedContracts\bin\Debug\SharedContracts.dll
+C:\Users\rineesh.ch\source\repos\LegacyPrinterRemoting\SharedContracts\bin\Debug\SharedContracts.pdb
+C:\Users\rineesh.ch\source\repos\LegacyPrinterRemoting\SharedContracts\obj\Debug\SharedContracts.csproj.AssemblyReference.cache
+C:\Users\rineesh.ch\source\repos\LegacyPrinterRemoting\SharedContracts\obj\Debug\SharedContracts.csproj.CoreCompileInputs.cache
+C:\Users\rineesh.ch\source\repos\LegacyPrinterRemoting\SharedContracts\obj\Debug\SharedContracts.dll
+C:\Users\rineesh.ch\source\repos\LegacyPrinterRemoting\SharedContracts\obj\Debug\SharedContracts.pdb

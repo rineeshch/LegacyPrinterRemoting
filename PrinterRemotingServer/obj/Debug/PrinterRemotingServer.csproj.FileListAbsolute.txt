@@ -1,0 +1,9 @@
+C:\Users\rineesh.ch\source\repos\LegacyPrinterRemoting\PrinterRemotingServer\obj\Debug\PrinterRemotingServer.csproj.AssemblyReference.cache
+C:\Users\rineesh.ch\source\repos\LegacyPrinterRemoting\PrinterRemotingServer\obj\Debug\PrinterRemotingServer.csproj.CoreCompileInputs.cache
+C:\Users\rineesh.ch\source\repos\LegacyPrinterRemoting\PrinterRemotingServer\bin\Debug\PrinterRemotingServer.pdb
+C:\Users\rineesh.ch\source\repos\LegacyPrinterRemoting\PrinterRemotingServer\bin\Debug\SharedContracts.dll
+C:\Users\rineesh.ch\source\repos\LegacyPrinterRemoting\PrinterRemotingServer\bin\Debug\SharedContracts.pdb
+C:\Users\rineesh.ch\source\repos\LegacyPrinterRemoting\PrinterRemotingServer\obj\Debug\PrinterR.40067BE3.Up2Date
+C:\Users\rineesh.ch\source\repos\LegacyPrinterRemoting\PrinterRemotingServer\obj\Debug\PrinterRemotingServer.pdb
+C:\Users\rineesh.ch\source\repos\LegacyPrinterRemoting\PrinterRemotingServer\bin\Debug\PrinterRemotingServer.exe
+C:\Users\rineesh.ch\source\repos\LegacyPrinterRemoting\PrinterRemotingServer\obj\Debug\PrinterRemotingServer.exe

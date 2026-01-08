@@ -1,0 +1,161 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\rineesh.ch\\source\\repos\\LegacyPrinterRemoting\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1D4BA983-FF8C-49B4-8052-982DB629BFA4}|PrinterRemotingServer\\PrinterRemotingServer.csproj|c:\\users\\rineesh.ch\\source\\repos\\legacyprinterremoting\\printerremotingserver\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D4BA983-FF8C-49B4-8052-982DB629BFA4}|PrinterRemotingServer\\PrinterRemotingServer.csproj|solutionrelative:printerremotingserver\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D4BA983-FF8C-49B4-8052-982DB629BFA4}|PrinterRemotingServer\\PrinterRemotingServer.csproj|c:\\users\\rineesh.ch\\source\\repos\\legacyprinterremoting\\printerremotingserver\\printerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D4BA983-FF8C-49B4-8052-982DB629BFA4}|PrinterRemotingServer\\PrinterRemotingServer.csproj|solutionrelative:printerremotingserver\\printerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1D862CD-B3D5-423A-BB16-9CD2EE02224B}|PrinterRemotingClient\\PrinterRemotingClient.csproj|c:\\users\\rineesh.ch\\source\\repos\\legacyprinterremoting\\printerremotingclient\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1D862CD-B3D5-423A-BB16-9CD2EE02224B}|PrinterRemotingClient\\PrinterRemotingClient.csproj|solutionrelative:printerremotingclient\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A34DDCAC-25B6-4656-9A20-04E75A99C35F}|SharedContracts\\SharedContracts.csproj|c:\\users\\rineesh.ch\\source\\repos\\legacyprinterremoting\\sharedcontracts\\iprinterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A34DDCAC-25B6-4656-9A20-04E75A99C35F}|SharedContracts\\SharedContracts.csproj|solutionrelative:sharedcontracts\\iprinterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A34DDCAC-25B6-4656-9A20-04E75A99C35F}|SharedContracts\\SharedContracts.csproj|c:\\users\\rineesh.ch\\source\\repos\\legacyprinterremoting\\sharedcontracts\\printerexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A34DDCAC-25B6-4656-9A20-04E75A99C35F}|SharedContracts\\SharedContracts.csproj|solutionrelative:sharedcontracts\\printerexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A34DDCAC-25B6-4656-9A20-04E75A99C35F}|SharedContracts\\SharedContracts.csproj|c:\\users\\rineesh.ch\\source\\repos\\legacyprinterremoting\\sharedcontracts\\printjob.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A34DDCAC-25B6-4656-9A20-04E75A99C35F}|SharedContracts\\SharedContracts.csproj|solutionrelative:sharedcontracts\\printjob.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A34DDCAC-25B6-4656-9A20-04E75A99C35F}|SharedContracts\\SharedContracts.csproj|c:\\users\\rineesh.ch\\source\\repos\\legacyprinterremoting\\sharedcontracts\\printstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A34DDCAC-25B6-4656-9A20-04E75A99C35F}|SharedContracts\\SharedContracts.csproj|solutionrelative:sharedcontracts\\printstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A34DDCAC-25B6-4656-9A20-04E75A99C35F}|SharedContracts\\SharedContracts.csproj|c:\\users\\rineesh.ch\\source\\repos\\legacyprinterremoting\\sharedcontracts\\printerinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A34DDCAC-25B6-4656-9A20-04E75A99C35F}|SharedContracts\\SharedContracts.csproj|solutionrelative:sharedcontracts\\printerinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PrinterException.cs",
+              "DocumentMoniker": "C:\\Users\\rineesh.ch\\source\\repos\\LegacyPrinterRemoting\\SharedContracts\\PrinterException.cs",
+              "RelativeDocumentMoniker": "SharedContracts\\PrinterException.cs",
+              "ToolTip": "C:\\Users\\rineesh.ch\\source\\repos\\LegacyPrinterRemoting\\SharedContracts\\PrinterException.cs",
+              "RelativeToolTip": "SharedContracts\\PrinterException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T06:06:42.27Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IPrinterService.cs",
+              "DocumentMoniker": "C:\\Users\\rineesh.ch\\source\\repos\\LegacyPrinterRemoting\\SharedContracts\\IPrinterService.cs",
+              "RelativeDocumentMoniker": "SharedContracts\\IPrinterService.cs",
+              "ToolTip": "C:\\Users\\rineesh.ch\\source\\repos\\LegacyPrinterRemoting\\SharedContracts\\IPrinterService.cs",
+              "RelativeToolTip": "SharedContracts\\IPrinterService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T06:36:18.393Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PrintStatus.cs",
+              "DocumentMoniker": "C:\\Users\\rineesh.ch\\source\\repos\\LegacyPrinterRemoting\\SharedContracts\\PrintStatus.cs",
+              "RelativeDocumentMoniker": "SharedContracts\\PrintStatus.cs",
+              "ToolTip": "C:\\Users\\rineesh.ch\\source\\repos\\LegacyPrinterRemoting\\SharedContracts\\PrintStatus.cs",
+              "RelativeToolTip": "SharedContracts\\PrintStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T06:35:21.257Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PrinterInfo.cs",
+              "DocumentMoniker": "C:\\Users\\rineesh.ch\\source\\repos\\LegacyPrinterRemoting\\SharedContracts\\PrinterInfo.cs",
+              "RelativeDocumentMoniker": "SharedContracts\\PrinterInfo.cs",
+              "ToolTip": "C:\\Users\\rineesh.ch\\source\\repos\\LegacyPrinterRemoting\\SharedContracts\\PrinterInfo.cs",
+              "RelativeToolTip": "SharedContracts\\PrinterInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T06:34:10.639Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PrinterService.cs",
+              "DocumentMoniker": "C:\\Users\\rineesh.ch\\source\\repos\\LegacyPrinterRemoting\\PrinterRemotingServer\\PrinterService.cs",
+              "RelativeDocumentMoniker": "PrinterRemotingServer\\PrinterService.cs",
+              "ToolTip": "C:\\Users\\rineesh.ch\\source\\repos\\LegacyPrinterRemoting\\PrinterRemotingServer\\PrinterService.cs",
+              "RelativeToolTip": "PrinterRemotingServer\\PrinterService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T06:07:55.799Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PrintJob.cs",
+              "DocumentMoniker": "C:\\Users\\rineesh.ch\\source\\repos\\LegacyPrinterRemoting\\SharedContracts\\PrintJob.cs",
+              "RelativeDocumentMoniker": "SharedContracts\\PrintJob.cs",
+              "ToolTip": "C:\\Users\\rineesh.ch\\source\\repos\\LegacyPrinterRemoting\\SharedContracts\\PrintJob.cs",
+              "RelativeToolTip": "SharedContracts\\PrintJob.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T06:07:30.253Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\rineesh.ch\\source\\repos\\LegacyPrinterRemoting\\PrinterRemotingClient\\Program.cs",
+              "RelativeDocumentMoniker": "PrinterRemotingClient\\Program.cs",
+              "ToolTip": "C:\\Users\\rineesh.ch\\source\\repos\\LegacyPrinterRemoting\\PrinterRemotingClient\\Program.cs",
+              "RelativeToolTip": "PrinterRemotingClient\\Program.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAgwCoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T06:06:21.695Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\rineesh.ch\\source\\repos\\LegacyPrinterRemoting\\PrinterRemotingServer\\Program.cs",
+              "RelativeDocumentMoniker": "PrinterRemotingServer\\Program.cs",
+              "ToolTip": "C:\\Users\\rineesh.ch\\source\\repos\\LegacyPrinterRemoting\\PrinterRemotingServer\\Program.cs",
+              "RelativeToolTip": "PrinterRemotingServer\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T06:05:27.874Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

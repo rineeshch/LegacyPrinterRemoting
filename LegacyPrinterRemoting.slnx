@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="PrinterRemotingClient/PrinterRemotingClient.csproj" />
+  <Project Path="PrinterRemotingServer/PrinterRemotingServer.csproj" />
+  <Project Path="SharedContracts/SharedContracts.csproj" />
+</Solution>
